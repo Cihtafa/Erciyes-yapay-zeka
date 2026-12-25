@@ -1,0 +1,16 @@
+{
+  "name": "ErciyesAI Asistan",
+  "short_name": "ErciyesAI",
+  "start_url": "/erciyesai/",
+  "display": "standalone",
+  "background_color": "#f4f1de",
+  "theme_color": "#3d405b",
+  "description": "Clippy tarzında sevimli yapay zeka asistanı.",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
